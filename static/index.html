@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Allampati Sushanth | AI & ML Engineer</title>
+<meta name="description" content="Portfolio of Allampati Sushanth: end-to-end machine learning projects, Smart India Hackathon 2025 winner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><a href="#top" class="mark">AS</a>
+  <nav><a href="#work">Work</a><a href="#skills">Skills</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <h1 id="name">Allampati Sushanth</h1>
+      <p class="role" id="title"></p>
+      <p class="lede" id="summary"></p>
+      <p class="links" id="links"></p>
+    </div>
+    <figure class="roc" aria-label="Interactive ROC curve of the churn model">
+      <svg id="rocsvg" viewBox="0 0 320 320" role="img">
+        <rect x="30" y="10" width="280" height="280" class="plot"/>
+        <line x1="30" y1="290" x2="310" y2="10" class="diag"/>
+        <path id="area" class="area"/><path id="curve" class="curve"/>
+        <circle id="dot" r="6" class="dot"/>
+        <text x="170" y="312" class="ax" text-anchor="middle">False positive rate</text>
+        <text x="10" y="150" class="ax" text-anchor="middle" transform="rotate(-90 10 150)">True positive rate</text>
+      </svg>
+      <figcaption>
+        <b id="auc"></b> ROC-AUC on the churn model. Slide the threshold:
+        <label class="sr" for="thr">Decision threshold</label>
+        <input id="thr" type="range" min="1" max="99" value="25">
+        <span id="readout"></span>
+      </figcaption>
+    </figure>
+  </section>
+  <section class="stats" id="stats"></section>
+  <section id="work"><h2>Projects</h2><div id="projects"></div></section>
+  <section id="skills"><h2>Skills</h2><dl id="skilllist"></dl></section>
+  <section id="background"><h2>Background</h2><div class="cols" id="bg"></div></section>
+  <section id="contact">
+    <h2>Get in touch</h2>
+    <form id="form" novalidate>
+      <label>Name<input name="name" required minlength="2" maxlength="80" autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label class="wide">Message<textarea name="message" rows="5" required minlength="10" maxlength="2000"></textarea></label>
+      <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer id="foot"></footer>
+<script src="/app.js"></script>
+</body>
+</html>

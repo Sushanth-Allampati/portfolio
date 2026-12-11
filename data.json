@@ -1,0 +1,144 @@
+{
+  "name": "Allampati Sushanth",
+  "title": "AI & ML engineer who ships models as working products",
+  "summary": "B.Tech CSE (AI) student. I take messy data through cleaning, features, modelling and evaluation, then deploy it behind an API and explain it to non-technical people with SHAP and dashboards.",
+  "email": "sushanthallampati@gmail.com",
+  "phone": "+91 9392111876",
+  "links": {
+    "GitHub": "https://github.com/Sushanth-Allampati",
+    "LinkedIn": "https://www.linkedin.com/in/sushanth-allampati-asus150306",
+    "HackerRank": "https://www.hackerrank.com/profile/A_Sushanth"
+  },
+  "auc": 0.84,
+  "stats": [
+    [
+      "0.84",
+      "ROC-AUC on churn model"
+    ],
+    [
+      "300+",
+      "MLflow experiments tracked"
+    ],
+    [
+      "70+",
+      "automated tests"
+    ],
+    [
+      "SIH 2025",
+      "national winner"
+    ]
+  ],
+  "projects": [
+    {
+      "name": "Customer Churn Prediction System",
+      "kind": "End-to-end ML pipeline",
+      "points": [
+        "Cleaned the IBM Telco dataset (7,000+ records), engineered features and handled class imbalance to train a LightGBM classifier at 0.84 ROC-AUC, tuned over 50+ Optuna trials.",
+        "Shipped a FastAPI service with prediction, batch inference and SHAP explainability endpoints, publicly deployed on Render.",
+        "Built a Streamlit dashboard so non-technical stakeholders can run and interpret live predictions.",
+        "Automated the lifecycle with GitHub Actions CI/CD, 300+ MLflow experiments and 70+ tests."
+      ],
+      "stack": [
+        "Python",
+        "LightGBM",
+        "FastAPI",
+        "Streamlit",
+        "Docker",
+        "GitHub Actions",
+        "MLflow",
+        "SHAP",
+        "Optuna"
+      ],
+      "link": "https://github.com/Sushanth-Allampati"
+    },
+    {
+      "name": "Krishi Sakhi",
+      "kind": "AI farmer advisory system, Smart India Hackathon 2025 winner",
+      "points": [
+        "Built ETL pipelines that ingest, clean and merge live weather, soil-health and market data from several APIs into one feature set.",
+        "Developed a FastAPI backend serving personalised crop-planning and irrigation advice to a React front end, integrated with AgriStack.",
+        "Added multilingual voice interaction so farmers with limited digital literacy can use it."
+      ],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "REST APIs",
+        "AgriStack"
+      ],
+      "link": "https://github.com/Sushanth-Allampati"
+    }
+  ],
+  "skills": {
+    "Languages": [
+      "Python",
+      "Java",
+      "SQL"
+    ],
+    "Machine learning": [
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "LightGBM",
+      "XGBoost",
+      "SHAP",
+      "Optuna"
+    ],
+    "Analysis": [
+      "EDA",
+      "Feature engineering",
+      "Class-imbalance handling",
+      "Model evaluation"
+    ],
+    "Visualisation": [
+      "Matplotlib",
+      "Seaborn",
+      "Streamlit",
+      "Tableau",
+      "Excel"
+    ],
+    "MLOps": [
+      "FastAPI",
+      "Docker",
+      "MLflow",
+      "GitHub Actions",
+      "Render"
+    ],
+    "Tools": [
+      "MySQL",
+      "Jupyter",
+      "VS Code",
+      "Git"
+    ]
+  },
+  "experience": [
+    {
+      "org": "Deloitte Australia",
+      "role": "Data Analytics Job Simulation (Forage)",
+      "when": "May 2025",
+      "text": "Built a Tableau dashboard and used Excel to classify transaction data in a forensic technology scenario."
+    },
+    {
+      "org": "Commonwealth Bank",
+      "role": "Intro to Data Science Job Simulation (Forage)",
+      "when": "July 2025",
+      "text": "Built data pipelines to aggregate insights, applied data anonymisation, and outlined database designs."
+    }
+  ],
+  "leadership": {
+    "role": "Vice President, IEEE Student Chapter",
+    "org": "Amrita Vishwa Vidyapeetham, Amaravati",
+    "text": "Organised technical guest lectures with faculty and industry speakers and led outreach that grew event participation."
+  },
+  "certs": [
+    "Applied Data Science Lab, WorldQuant University",
+    "Data Analysis with Python and Scientific Computing with Python, freeCodeCamp",
+    "SQL (Basic, Intermediate, Advanced), Python Basics, Problem Solving, HackerRank"
+  ],
+  "education": {
+    "degree": "B.Tech, Computer Science & Engineering (AI)",
+    "school": "Amrita Vishwa Vidyapeetham, Amaravati",
+    "grad": "Expected May 2028",
+    "cgpa": "8.13 CGPA after semester 4"
+  }
+}
