@@ -48,10 +48,12 @@ def contact(body: Contact, request: Request):
         f.write(json.dumps(entry) + "\n")
     if WEBHOOK:
         try:
-            payload = json.dumps({"content": f"New message from {body.name} <{body.email}>:\n{body.message}"}).encode()
-            urllib.request.urlopen(urllib.request.Request(WEBHOOK, payload, {"Content-Type": "application/json"}), timeout=5)
-        except Exception:
-            pass  # never fail the visitor because the webhook is down
+            text = f"New message from {body.name} <{body.email}>:\n{body.message}"[:1900]
+            payload = json.dumps({"content": text, "allowed_mentions": {"parse": []}}).encode()
+            headers = {"Content-Type": "application/json", "User-Agent": "portfolio-contact/1.0"}
+            urllib.request.urlopen(urllib.request.Request(WEBHOOK, payload, headers), timeout=5)
+        except Exception as e:
+            print("Webhook failed:", e)
     return {"ok": True}
 
 
