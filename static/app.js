@@ -19,7 +19,7 @@ function roc(auc) {
 }
 
 function render(p) {
-  document.title = `${p.name} | AI & ML Engineer`;
+  document.title = `${p.name} | Data Scientist & Analyst`;
   $("name").textContent = p.name; $("title").textContent = p.title; $("summary").textContent = p.summary;
   $("auc").textContent = p.auc.toFixed(2);
   const links = $("links");
