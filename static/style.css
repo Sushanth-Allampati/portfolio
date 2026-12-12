@@ -463,3 +463,8 @@ footer {
     font-weight: 500;
     margin-left: .3rem
 }
+
+.cols p a {
+    color: var(--blue);
+    font-weight: 500
+}

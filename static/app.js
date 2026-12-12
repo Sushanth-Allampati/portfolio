@@ -43,8 +43,11 @@ function render(p) {
 
   const bg = $("bg"), exp = el("div"), side = el("div");
   exp.append(el("h3", "", "Experience"));
-  p.experience.forEach((x) => { const d = el("div"); const s = el("strong", "", `${x.org}, ${x.when}`); d.append(s, el("p", "", `${x.role}. ${x.text}`)); exp.append(d); });
-  const L = p.leadership, E = p.education, ul = el("ul");
+  p.experience.forEach((x) => {
+    const d = el("div"), s = el("strong", "", `${x.org}, ${x.when}`), t = el("p", "", `${x.role}. ${x.text} `);
+    if (x.url && x.url !== "#") { const v = el("a", "", "Verify"); v.href = x.url; v.target = "_blank"; v.rel = "noopener"; t.append(v); }
+    d.append(s, t); exp.append(d);
+  }); const L = p.leadership, E = p.education, ul = el("ul");
   side.append(el("h3", "", "Leadership"));
   const ld = el("p"); const ls = el("strong", "", L.role); ld.append(ls, ` at ${L.org}. ${L.text}`); side.append(ld);
   side.append(el("h3", "", "Education"));
