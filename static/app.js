@@ -49,7 +49,13 @@ function render(p) {
   const ld = el("p"); const ls = el("strong", "", L.role); ld.append(ls, ` at ${L.org}. ${L.text}`); side.append(ld);
   side.append(el("h3", "", "Education"));
   const ed = el("p"); ed.append(el("strong", "", E.degree), ` at ${E.school}. ${E.grad}. ${E.cgpa}.`); side.append(ed);
-  side.append(el("h3", "", "Certifications")); p.certs.forEach((c) => ul.append(el("li", "", c))); side.append(ul);
+  side.append(el("h3", "", "Certifications"));
+  p.certs.forEach((c) => {
+    const li = el("li", "", c.name + " ");
+    if (c.url && c.url !== "#") { const v = el("a", "", "Verify"); v.href = c.url; v.target = "_blank"; v.rel = "noopener"; li.append(v); }
+    ul.append(li);
+  });
+  side.append(ul);
   bg.append(exp, side);
   $("foot").textContent = `© ${new Date().getFullYear()} ${p.name}`;
 }

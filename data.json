@@ -131,14 +131,43 @@
     "text": "Organised technical guest lectures with faculty and industry speakers and led outreach that grew event participation."
   },
   "certs": [
-    "Applied Data Science Lab, WorldQuant University",
-    "Data Analysis with Python and Scientific Computing with Python, freeCodeCamp",
-    "SQL (Basic, Intermediate, Advanced), Python Basics, Problem Solving, HackerRank"
+    {
+      "name": "Applied Data Science Lab, WorldQuant University",
+      "url": "https://www.credly.com/badges/d8e6285d-dabd-4b32-9e89-13d6bd6a8a77/public_url"
+    },
+    {
+      "name": "Data Analysis with Python, freeCodeCamp",
+      "url": "https://freecodecamp.org/certification/code_survivor/data-analysis-with-python-v7"
+    },
+    {
+      "name": "Scientific Computing with Python, freeCodeCamp",
+      "url": "https://freecodecamp.org/certification/code_survivor/scientific-computing-with-python-v7"
+    },
+    {
+      "name": "SQL Advanced, HackerRank",
+      "url": "https://www.hackerrank.com/certificates/a5ed93e5eb9d"
+    },
+    {
+      "name": "SQL Intermediate, HackerRank",
+      "url": "https://www.hackerrank.com/certificates/8b5b361cb73e"
+    },
+    {
+      "name": "SQL Basic, HackerRank",
+      "url": "https://www.hackerrank.com/certificates/dec090a2e8d5"
+    },
+    {
+      "name": "Python Basics, HackerRank",
+      "url": "https://www.hackerrank.com/certificates/85f38ce7a311"
+    },
+    {
+      "name": "Problem Solving Basic, HackerRank",
+      "url": "https://www.hackerrank.com/certificates/ffeb72cb3025"
+    }
   ],
   "education": {
     "degree": "B.Tech, Computer Science & Engineering (AI)",
     "school": "Amrita Vishwa Vidyapeetham, Amaravati",
     "grad": "Expected May 2028",
-    "cgpa": "8.13 CGPA after semester 4"
+    "cgpa": "8.13 CGPA after semester 5"
   }
 }
