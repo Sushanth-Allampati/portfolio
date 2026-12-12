@@ -34,7 +34,7 @@ function render(p) {
     a.append(el("h3", "", pr.name), el("p", "kind", pr.kind));
     pr.stack.forEach((s) => chips.append(el("span", "", s)));
     a.append(chips);
-    const lk = el("a", "", "View on GitHub"); lk.href = pr.link; lk.target = "_blank"; lk.rel = "noopener"; a.append(lk);
+    const lk = el("a", "", "Live Demo"); lk.href = pr.link; lk.target = "_blank"; lk.rel = "noopener"; a.append(lk);
     pr.points.forEach((t) => ul.append(el("li", "", t))); b.append(ul);
     r.append(a, b); $("projects").append(r);
   });
