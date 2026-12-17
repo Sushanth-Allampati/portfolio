@@ -134,6 +134,10 @@
   },
   "certs": [
     {
+      "name": "AWS Certified AI Practitioner, Amazon Web Services",
+      "url": "https://www.credly.com/badges/dd43e3c9-55d4-4445-a8f7-8dd488670a07/public_url"
+    },
+    {
       "name": "Applied Data Science Lab, WorldQuant University",
       "url": "https://www.credly.com/badges/d8e6285d-dabd-4b32-9e89-13d6bd6a8a77/public_url"
     },
