@@ -77,3 +77,22 @@ $("form").addEventListener("submit", async (e) => {
   } catch { st.textContent = "Network error. Try again in a moment."; }
   btn.disabled = false;
 });
+
+// soft circle that follows the mouse (desktop only)
+(() => {
+  if (!matchMedia("(hover:hover) and (pointer:fine)").matches || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  const c = document.createElement("div");
+  c.className = "cursor";
+  document.body.append(c);
+  let x = innerWidth / 2, y = innerHeight / 2, cx = x, cy = y;
+  addEventListener("mousemove", (e) => { x = e.clientX; y = e.clientY; c.classList.add("on"); });
+  document.addEventListener("mouseleave", () => c.classList.remove("on"));
+  document.addEventListener("mouseover", (e) => c.classList.toggle("big", !!e.target.closest("a,button,input,textarea,label")));
+  document.addEventListener("mousedown", () => c.classList.add("down"));
+  document.addEventListener("mouseup", () => c.classList.remove("down"));
+  (function loop() {
+    cx += (x - cx) * 0.2; cy += (y - cy) * 0.2;
+    c.style.transform = `translate(${cx}px, ${cy}px) translate(-50%, -50%)`;
+    requestAnimationFrame(loop);
+  })();
+})();
