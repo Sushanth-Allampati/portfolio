@@ -78,31 +78,3 @@ $("form").addEventListener("submit", async (e) => {
   btn.disabled = false;
 });
 
-// circle that follows the mouse
-(() => {
-  if (matchMedia("(pointer:coarse) and (hover:none)").matches) return; // skip phones and tablets
-  const calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
-  const c = document.createElement("div");
-  c.id = "follower";
-  c.style.cssText = "position:fixed;left:0;top:0;width:34px;height:34px;border-radius:50%;pointer-events:none;z-index:2147483647;opacity:0;" +
-    "background:color-mix(in srgb,var(--blue) 22%,transparent);border:1.5px solid color-mix(in srgb,var(--blue) 55%,transparent);" +
-    "transition:opacity .25s,scale .25s,background .25s;";
-  document.body.append(c);
-  let x = innerWidth / 2, y = innerHeight / 2, cx = x, cy = y;
-  addEventListener("pointermove", (e) => { if (e.pointerType === "touch") return; x = e.clientX; y = e.clientY; c.style.opacity = 1; });
-  document.addEventListener("mouseleave", () => { c.style.opacity = 0; });
-  document.addEventListener("mouseover", (e) => {
-    const hot = !!(e.target.closest && e.target.closest("a,button,input,textarea,label"));
-    c.style.scale = hot ? 1.9 : 1;
-    c.style.background = `color-mix(in srgb,var(${hot ? "--mint" : "--blue"}) ${hot ? 25 : 22}%,transparent)`;
-  });
-  document.addEventListener("mousedown", () => { c.style.scale = 0.8; });
-  document.addEventListener("mouseup", () => { c.style.scale = 1; });
-  (function loop() {
-    const k = calm ? 1 : 0.2;
-    cx += (x - cx) * k; cy += (y - cy) * k;
-    c.style.transform = `translate(${cx}px, ${cy}px) translate(-50%, -50%)`;
-    requestAnimationFrame(loop);
-  })();
-  console.log("cursor follower ready");
-})();
