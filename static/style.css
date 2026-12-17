@@ -752,34 +752,3 @@ footer {
         scroll-behavior: auto
     }
 }
-
-
-.cursor {
-    position: fixed;
-    left: 0;
-    top: 0;
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    pointer-events: none;
-    z-index: 9999;
-    background: color-mix(in srgb, var(--blue) 22%, transparent);
-    border: 1.5px solid color-mix(in srgb, var(--blue) 55%, transparent);
-    -webkit-backdrop-filter: blur(2px);
-    backdrop-filter: blur(2px);
-    opacity: 0;
-    transition: opacity .25s, scale .25s, background .25s
-}
-
-.cursor.on {
-    opacity: 1
-}
-
-.cursor.big {
-    scale: 1.9;
-    background: color-mix(in srgb, var(--mint) 25%, transparent)
-}
-
-.cursor.down {
-    scale: .8
-}
